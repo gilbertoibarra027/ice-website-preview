@@ -1,4 +1,4 @@
-/* Waitlist form for course.html — same endpoint and thank-you flow as the live contact form. */
+/* Waitlist form for courses.html — same endpoint and thank-you flow as the live contact form. */
 (function(){
   var form=document.getElementById('waitlist-form'); if(!form) return;
   var ENDPOINT='https://formsubmit.co/ajax/support@incomecreditequity.com';
